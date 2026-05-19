@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React | 2026</title>
+    <script defer type="module" src="./main.js" defer></script>
+</head>
+<body>
+    <div id="root">
+        <h1>Testing React Library</h1>
+            <!-- <button onclick="getOutput()"">Get the Output</button> -->
+             <button id="btn">Get the output</button> 
+    </div>
+    
+</body>
+</html>
+
+<!-- why it doesn't work:Module have their own scope.
+They dont pollute the global window object.This is by design to prevent conflicts and keep code modular 
+
+Solution:-window.getOutput=getOutput;
+-->
